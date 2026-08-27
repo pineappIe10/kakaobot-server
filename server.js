@@ -28,7 +28,7 @@ app.get('/get-command', (req, res) => {
 
 // 기본 루트 접속 확인용
 app.get('/', (req, res) => {
-    res.send("카카오톡 봇 클라우드 서버 정상 동작 중!");
+    res.send("파이내플 봇 클라우드 서버 정상 동작 중-!");
 });
 
 app.listen(PORT, () => {
